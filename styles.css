@@ -1,0 +1,122 @@
+body {
+  background: #18171d;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0;
+}
+h1 {
+  margin-bottom: 24px;
+  font-weight: bold;
+  font-size: 2rem;
+}
+.timer-input {
+  background: #282a37;
+  padding: 24px;
+  border-radius: 18px;
+  display: flex;
+  margin-bottom: 24px;
+}
+form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+input[type='number'] {
+  width: 44px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #fff;
+  color: #fff;
+  font-size: 1.7rem;
+  text-align: center;
+  outline: none;
+}
+button {
+  background: #ffff4d;
+  color: #282a37;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 24px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.current-timers-label {
+  margin: 20px auto 8px auto;
+  background: #282a37;
+  color: #fff;
+  padding: 12px 34px;
+  border-radius: 24px;
+  width: max-content;
+  font-size: 1.1rem;
+  text-align: center;
+}
+ul#timers-list {
+  list-style: none;
+  padding: 0;
+  width: 420px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.timer-item {
+  background: #282a37;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 32px;
+  border-radius: 18px;
+  font-size: 1.5rem;
+}
+.timer-ended {
+  background: #ffff4d;
+  color: #282a37;
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 24px;
+  border-radius: 12px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.timer-up-msg {
+  margin-bottom: 12px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.timer-controls button,
+.stop {
+  padding: 8px 24px;
+  background: #282a37;
+  color: #ffff4d;
+  border: none;
+  border-radius: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.stop {
+  margin-top: 10px;
+}
+.timer-controls .delete {
+  background: #ffff4d;
+  color: #282a37;
+}
+/* Responsive */
+@media (max-width: 600px) {
+  .timer-input,
+  ul#timers-list,
+  .timer-item {
+    width: 95vw;
+    max-width: 95vw;
+  }
+}
